@@ -1,0 +1,26 @@
+OINEZ PODOLOGIA — PRIMERA VERSIÓN
+==================================
+
+Contenido:
+- index.html: página principal bilingüe (castellano/euskera).
+- styles.css: diseño adaptable a móvil y ordenador.
+- script.js: selector de idioma y menú móvil.
+- assets/logo-oinez-original.jpg: logotipo facilitado.
+
+IMPORTANTE SOBRE ESTA PRIMERA VERSIÓN
+- Es una maqueta inicial, no está lista todavía para publicar como web definitiva.
+- La página actual consultada muestra teléfono 943 291 172, Quiropodia, Análisis de la Marcha y Soportes Plantares.
+- No se ha inventado dirección postal, horario, nombre de profesional ni correo.
+- La traducción al euskera es una primera propuesta y debe revisarla una persona competente antes de publicar.
+- No incluye todavía aviso legal, privacidad, cookies ni formulario funcional. Hay que preparar esos textos con los datos reales del titular y configurar cualquier formulario con garantías de protección de datos.
+- No se debe cambiar el dominio ni cancelar Wix hasta validar contenido, imágenes, textos legales y DNS.
+
+PUBLICAR EN CLOUDFLARE PAGES
+1. Crear una cuenta gratuita en Cloudflare.
+2. En Pages, crear un proyecto y subir este contenido (o conectar un repositorio Git).
+3. Probar primero la dirección *.pages.dev.
+4. Cuando esté aprobada, añadir el dominio propio y configurar DNS siguiendo las instrucciones de Cloudflare.
+5. Conservar los registros MX/TXT del correo si el dominio también se usa para email.
+
+CAMBIO DE DISEÑO (V2)
+- Se ha simplificado la imagen principal: sin óvalos decorativos ni tarjeta flotante; fotografía rectangular, limpia y con pie discreto.
