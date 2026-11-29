@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Contacto | Oinez Podologia</title>
+  <meta name="description" content="Contacta con Oinez Podologia. Envíanos tu consulta y te responderemos lo antes posible.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Estilos propios de la página de contacto; mantienen la identidad de Oinez */
+    .form-page {
+      min-height: calc(100vh - 180px);
+      padding: 72px 8% 90px;
+      background: var(--soft);
+    }
+    .form-intro {
+      max-width: 760px;
+      margin: 0 auto 38px;
+    }
+    .form-intro h1 {
+      margin: 24px 0 16px;
+      font: 600 clamp(38px, 5vw, 58px)/1.12 Manrope, sans-serif;
+      letter-spacing: -.055em;
+    }
+    .form-intro h1 em { font-style: normal; color: var(--pink); }
+    .form-intro p {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.85;
+    }
+    .contact-form-card {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 48px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 14px 14px 0 #f0edf7;
+    }
+    .contact-form { display: grid; gap: 23px; }
+    .form-field { display: grid; gap: 9px; }
+    .form-field label {
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .07em;
+    }
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 400 15px 'DM Sans', Arial, sans-serif;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .form-field input { min-height: 52px; }
+    .form-field textarea { min-height: 165px; resize: vertical; line-height: 1.7; }
+    .form-field input:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--pink);
+      box-shadow: 0 0 0 3px rgba(237, 11, 98, .08);
+    }
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: #aaa4ae; }
+    .form-submit-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      margin-top: 5px;
+    }
+    .form-submit {
+      min-width: 190px;
+      min-height: 52px;
+      padding: 15px 24px;
+      border: 0;
+      background: var(--pink);
+      color: #fff;
+      font: 700 14px 'DM Sans', Arial, sans-serif;
+      cursor: pointer;
+      transition: .2s;
+    }
+    .form-submit:hover { background: #c9004d; transform: translateY(-2px); }
+    .form-submit:disabled { opacity: .6; cursor: wait; transform: none; }
+    #respuestaContacto {
+      min-height: 22px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .back-home {
+      display: inline-block;
+      margin-top: 34px;
+      color: var(--pink);
+      font-size: 13px;
+      font-weight: 700;
+      border-bottom: 1px solid #f5bfd3;
+      padding-bottom: 6px;
+    }
+    .back-home:hover { color: var(--ink); }
+    .form-honeypot {
+      position: absolute !important;
+      left: -10000px !important;
+      width: 1px !important;
+      height: 1px !important;
+      overflow: hidden !important;
+    }
+    @media (max-width: 650px) {
+      .form-page { padding: 52px 7% 65px; }
+      .contact-form-card { box-shadow: 8px 8px 0 #f0edf7; }
+      .form-submit-row { align-items: stretch; }
+      .form-submit { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Oinez Podologia, inicio">
+    <img src="assets/logo-oinez-original.jpg" alt="Símbolo de Oinez Podologia">
+    <span>OINEZ <small>PODOLOGIA</small></span>
+  </a>
+
+  <nav aria-label="Navegación principal">
+    <a href="index.html#clinica" data-es="La clínica" data-eu="Klinika">La clínica</a>
+    <a href="index.html#servicios" data-es="Servicios" data-eu="Zerbitzuak">Servicios</a>
+    <a href="index.html#contacto" data-es="Contacto" data-eu="Kontaktua">Contacto</a>
+  </nav>
+
+  <div class="header-actions">
+    <div class="language" aria-label="Seleccionar idioma">
+      <button class="lang active" data-lang="es" aria-pressed="true">ES</button>
+      <span>/</span>
+      <button class="lang" data-lang="eu" aria-pressed="false">EU</button>
+    </div>
+    <a class="button button-dark" href="tel:+34943291172" data-es="Pedir cita" data-eu="Hitzordua eskatu">Pedir cita</a>
+  </div>
+  <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+</header>
+
+<main>
+  <section class="form-page">
+    <div class="form-intro">
+      <div class="section-label">
+        <span>03</span>
+        <span data-es="CONTACTO" data-eu="KONTAKTUA">CONTACTO</span>
+      </div>
+      <h1 data-es="Estamos aquí<br><em>para ayudarte.</em>" data-eu="Hemen gaude<br><em>laguntzeko.</em>">Estamos aquí<br><em>para ayudarte.</em></h1>
+      <p data-es="Si tienes alguna pregunta o quieres consultarnos algo, escríbenos. En Oinez Podologia estaremos encantados de atenderte."
+         data-eu="Galderarik baduzu edo zerbait kontsultatu nahi badiguzu, idatzi. Oinez Podologian pozik hartuko zaitugu.">
+        Si tienes alguna pregunta o quieres consultarnos algo, escríbenos. En Oinez Podologia estaremos encantados de atenderte.
+      </p>
+    </div>
+
+    <div class="contact-form-card">
+      <form class="contact-form" id="formularioContacto">
+        <div class="form-field">
+          <label for="nombre" data-es="NOMBRE" data-eu="IZENA">NOMBRE</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" maxlength="100" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email" data-es="CORREO ELECTRÓNICO" data-eu="POSTA ELEKTRONIKOA">CORREO ELECTRÓNICO</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" maxlength="254" autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="mensaje" data-es="MENSAJE" data-eu="MEZUA">MENSAJE</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu mensaje..." rows="6" maxlength="5000" required></textarea>
+        </div>
+
+        <div class="form-honeypot" aria-hidden="true">
+          <label for="website">No rellenes este campo</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="form-submit-row">
+          <button class="form-submit" type="submit" id="botonEnviar"
+                  data-es="Enviar mensaje ↗" data-eu="Bidali mezua ↗">Enviar mensaje ↗</button>
+          <p id="respuestaContacto" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <a class="back-home" href="index.html"
+         data-es="← Volver a Oinez Podologia" data-eu="← Itzuli Oinez Podologiara">
+        ← Volver a Oinez Podologia
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="footer-brand" href="index.html">OINEZ <small>PODOLOGIA</small></a>
+  <span data-es="Cuidamos tus pies. Te acompañamos en cada paso."
+        data-eu="Zure oinak zaintzen ditugu. Urrats bakoitzean zurekin.">
+    Cuidamos tus pies. Te acompañamos en cada paso.
+  </span>
+  <span>© <span id="year"></span> Oinez Podologia</span>
+</footer>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  const formulario = document.getElementById("formularioContacto");
+  const boton = document.getElementById("botonEnviar");
+  const respuesta = document.getElementById("respuestaContacto");
+
+  // URL del Worker de Cloudflare facilitada para este formulario.
+  const URL_WORKER = "https://contact-api.oinez-nfo-podologia.workers.dev";
+
+  const textosBoton = {
+    es: "Enviar mensaje ↗",
+    eu: "Bidali mezua ↗",
+    enviandoEs: "Enviando...",
+    enviandoEu: "Bidaltzen..."
+  };
+
+  function idiomaActual() {
+    return document.documentElement.lang === "eu" ? "eu" : "es";
+  }
+
+  function actualizarPlaceholders() {
+    const eu = idiomaActual() === "eu";
+    document.getElementById("nombre").placeholder = eu ? "Zure izena" : "Tu nombre";
+    document.getElementById("email").placeholder = eu ? "zure@email.com" : "tu@email.com";
+    document.getElementById("mensaje").placeholder = eu ? "Idatzi zure mezua hemen..." : "Escribe aquí tu mensaje...";
+  }
+
+  document.querySelectorAll(".lang").forEach(function (botonIdioma) {
+    botonIdioma.addEventListener("click", function () {
+      setTimeout(actualizarPlaceholders, 0);
+    });
+  });
+  actualizarPlaceholders();
+
+  formulario.addEventListener("submit", async function (evento) {
+    evento.preventDefault();
+
+    boton.disabled = true;
+    boton.textContent = idiomaActual() === "eu" ? textosBoton.enviandoEu : textosBoton.enviandoEs;
+    respuesta.textContent = "";
+    respuesta.style.color = "var(--muted)";
+
+    const datos = {
+      nombre: document.getElementById("nombre").value.trim(),
+      email: document.getElementById("email").value.trim(),
+      mensaje: document.getElementById("mensaje").value.trim(),
+      website: document.getElementById("website").value
+    };
+
+    try {
+      const peticion = await fetch(URL_WORKER, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(datos)
+      });
+
+      const resultado = await peticion.json();
+
+      if (!peticion.ok || !resultado.ok) {
+        throw new Error(resultado.error || "No se pudo enviar el mensaje.");
+      }
+
+      respuesta.textContent = idiomaActual() === "eu"
+        ? "Mezua behar bezala bidali da. Eskerrik asko!"
+        : "¡Mensaje enviado correctamente! Gracias por contactar con nosotros.";
+      respuesta.style.color = "green";
+      formulario.reset();
+      actualizarPlaceholders();
+
+    } catch (error) {
+      console.error("Error al enviar:", error);
+      respuesta.textContent = idiomaActual() === "eu"
+        ? "Ezin izan da mezua bidali. Saiatu berriro geroago."
+        : "No se ha podido enviar el mensaje. Inténtalo de nuevo más tarde.";
+      respuesta.style.color = "var(--pink)";
+
+    } finally {
+      boton.disabled = false;
+      boton.textContent = idiomaActual() === "eu" ? textosBoton.eu : textosBoton.es;
+    }
+  });
+})();
+</script>
+</body>
+</html>
